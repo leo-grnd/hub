@@ -1,0 +1,16 @@
+{
+  "name": "Léo Garnaud — Outils web",
+  "short_name": "Outils",
+  "description": "Une collection de petits outils web utiles, gratuits et sans pub : carburants, couleur, énergie, qualité de l'air.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "fr",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0d0d0d",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "categories": ["utilities"]
+}
